@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+=======
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+>>>>>>> e886fe2 (Initial commit)
 
 # Compiled output
 /dist
@@ -26,7 +30,10 @@ yarn-error.log
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
+<<<<<<< HEAD
 !.vscode/mcp.json
+=======
+>>>>>>> e886fe2 (Initial commit)
 .history/*
 
 # Miscellaneous
@@ -37,7 +44,10 @@ yarn-error.log
 /libpeerconnection.log
 testem.log
 /typings
+<<<<<<< HEAD
 __screenshots__/
+=======
+>>>>>>> e886fe2 (Initial commit)
 
 # System files
 .DS_Store

@@ -12,10 +12,17 @@
         "background": {
           "activeOnStart": true,
           "beginsPattern": {
+<<<<<<< HEAD
             "regexp": "Changes detected"
           },
           "endsPattern": {
             "regexp": "bundle generation (complete|failed)"
+=======
+            "regexp": "(.*?)"
+          },
+          "endsPattern": {
+            "regexp": "bundle generation complete"
+>>>>>>> e886fe2 (Initial commit)
           }
         }
       }
@@ -30,10 +37,17 @@
         "background": {
           "activeOnStart": true,
           "beginsPattern": {
+<<<<<<< HEAD
             "regexp": "Changes detected"
           },
           "endsPattern": {
             "regexp": "bundle generation (complete|failed)"
+=======
+            "regexp": "(.*?)"
+          },
+          "endsPattern": {
+            "regexp": "bundle generation complete"
+>>>>>>> e886fe2 (Initial commit)
           }
         }
       }
